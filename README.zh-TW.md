@@ -1,14 +1,16 @@
-# PokerArena｜德州撲克 SNG、MTT 與競技賽事平台
+# PokerArena｜德州撲克 SNG/MTT 競技賽事平台源碼｜Texas Hold'em Tournament Platform
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [專案首頁](https://alibabamayun888.github.io/PokerArena-Competition-Platform/zh-TW/)
+**德州撲克競技賽事平台源碼** — Unity3D 跨平台用戶端 + C++17 即時遊戲伺服器 + Java 營運管理後台。支援 MTT 多桌錦標賽、SNG 單桌快速賽、競技排名賽、實名認證與線下賽事門票聯動。
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Client-Unity3D-000000?logo=unity&logoColor=white" alt="Unity3D 德州撲克客戶端">
-  <img src="https://img.shields.io/badge/Game_Server-C%2B%2B17-00599C?logo=c%2B%2B&logoColor=white" alt="C++17 遊戲伺服器">
-  <img src="https://img.shields.io/badge/Admin-Java%2017-ED8B00?logo=openjdk&logoColor=white" alt="Java 17 管理後台">
-  <img src="https://img.shields.io/badge/Tournament-SNG%20%7C%20MTT-C62828" alt="SNG 與 MTT 德州撲克比賽">
-</p>
+**Texas Hold'em Poker Tournament Platform Source Code** — Unity3D client + C++17 game server + Java admin backend. Supports MTT, SNG, ranked tournaments, identity verification, and live-event ticket integration.
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [項目主頁](https://alibabamayun888.github.io/PokerArena-Competition-Platform/)
+
+---
+
+## 相關搜尋
+
+德州撲克賽事平台源碼 · 德州 SNG 源碼 · 德州 MTT 源碼 · 撲克錦標賽系統 · 競技排名賽平台 · Unity 撲克用戶端 · C++ 遊戲伺服器
 **PokerArena Competition Platform** 是一套面向德州撲克 SNG、MTT、競技排名賽和線上線下賽事串接的比賽平台。系統採用 **Unity3D 跨平台客戶端、C++ 即時遊戲伺服器和 Java 營運管理後台**，涵蓋賽事報名、身分認證、牌桌競技、盲注升級、淘汰晉級、即時排名、獎勵結算與線下比賽門票兌換流程。
 
 專案適用於德州撲克賽事平台開發、多人即時競技遊戲研究、線上資格賽、線下比賽報名和賽事營運系統整合。儲存庫頁面展示產品與技術方案；實際部署前請依程式碼版本核對模組、相依套件與合規要求。

@@ -4,7 +4,7 @@
 
 **Texas Hold'em Poker Tournament Platform Source Code** — Unity3D client + C++17 game server + Java admin backend. Supports MTT, SNG, ranked tournaments, identity verification, and live-event ticket integration.
 
-简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [項目主頁](https://alibabamayun888.github.io/PokerArena-Competition-Platform/)
+[简体中文](README.md) | [English](README.en.md) | [項目主頁](https://alibabamayun888.github.io/PokerArena-Competition-Platform/)
 
 ---
 

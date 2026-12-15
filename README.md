@@ -1,3 +1,18 @@
+# PokerArena｜德州扑克 SNG/MTT 竞技赛事平台源码｜Texas Hold'em Tournament Platform
+
+**德州扑克竞技赛事平台源码** — Unity3D 跨平台客户端 + C++17 实时游戏服务器 + Java 运营管理后台。支持 MTT 多桌锦标赛、SNG 单桌快速赛、竞技排名赛、实名认证与线下赛事门票联动。
+
+**Texas Hold'em Poker Tournament Platform Source Code** — Unity3D client + C++17 game server + Java admin backend. Supports MTT, SNG, ranked tournaments, identity verification, and live-event ticket integration.
+
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [项目主页](https://alibabamayun888.github.io/PokerArena-Competition-Platform/)
+
+---
+
+## 相关搜索
+
+德州扑克赛事平台源码 · 德州 SNG 源码 · 德州 MTT 源码 · 扑克锦标赛系统 · 竞技排名赛平台 · Unity 扑克客户端 · C++ 游戏服务端
+/////////////////////
+
 # PokerArena｜德州扑克 SNG、MTT 与竞技赛事平台
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [项目主页](https://alibabamayun888.github.io/PokerArena-Competition-Platform/)
